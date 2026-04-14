@@ -1,55 +1,55 @@
 # Dr. Yashika Agarwal
 
-BDS | Pursuing MDS
+BDS | Pursuing MDS in Pediatric Dentistry
 
 ---
 
 ## About Me
 
-I am a dedicated dental professional with a Bachelor of Dental Surgery (BDS) degree, currently pursuing my Master of Dental Surgery (MDS). I am passionate about delivering patient-centered care with a focus on precision, empathy, and continuous learning.
+I am a dental professional with a strong focus on pediatric care, currently pursuing my Master of Dental Surgery (MDS) in Pediatric Dentistry. I am deeply interested in creating a positive and comfortable dental experience for children while ensuring high-quality clinical care.
 
-My approach combines clinical expertise with a commitment to staying updated with modern dental practices and techniques.
+My approach emphasizes patience, communication, and preventive care, aiming to build long-term oral health habits from an early age.
 
 ---
 
 ## Education
 
 - Bachelor of Dental Surgery (BDS)
-- Master of Dental Surgery (MDS) (Currently Pursuing)
+- Master of Dental Surgery (MDS) – Pediatric Dentistry (Currently Pursuing)
 
 ---
 
 ## Clinical Interests
 
-- Conservative Dentistry  
-- Endodontics  
-- Preventive Dentistry  
-- Cosmetic Dentistry  
+- Pediatric & Preventive Dentistry  
+- Behavior Management in Children  
+- Restorative Procedures in Primary Teeth  
+- Pulp Therapy (Pulpectomy / Pulpotomy)  
+- Early Orthodontic Assessment  
 
 ---
 
 ## Skills
 
-- Patient Diagnosis & Treatment Planning  
-- Root Canal Treatment (RCT)  
-- Dental Restorations  
-- Oral Prophylaxis  
-- Patient Communication & Care  
+- Child Behavior Guidance  
+- Diagnosis & Treatment Planning  
+- Preventive Dental Care  
+- Restorative & Endodontic Procedures (Pediatric)  
+- Patient & Parent Communication  
 
 ---
 
 ## Experience
 
-Details can be added here:
-- Internships  
-- Clinical rotations  
-- Hands-on training  
+- Clinical training during BDS internship  
+- Exposure to pediatric case handling and preventive care protocols  
+- Ongoing hands-on experience during MDS training  
 
 ---
 
 ## Philosophy
 
-> “Quality dental care begins with understanding the patient, not just the problem.”
+> “A child’s first dental experience shapes their lifelong attitude towards oral health.”
 
 ---
 
@@ -62,4 +62,4 @@ Details can be added here:
 
 ## Notes
 
-This portfolio is a simple representation of my professional journey and ongoing learning in the field of dentistry.
+This page reflects my ongoing journey in pediatric dentistry, with a focus on building trust, comfort, and healthy habits in young patients.
